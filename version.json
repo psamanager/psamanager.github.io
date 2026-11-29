@@ -1,8 +1,8 @@
 {
-  "versionCode": 55,
-  "versionName": "1.55-IBOpro",
+  "versionCode": 56,
+  "versionName": "1.56-BETA",
   "mandatory": true,
-  "apkUrl": "https://github.com/psamanager/psamanager.github.io/releases/download/1.55-IBOpro/TVSTREAMX.apk",
-  "sha256": "F033FF914786103A8C8D1EFD5F9BA2CF68EEA5FEC8A75FBFF8CC7A8A25358926",
-  "changelog": "🚀 ATUALIZAÇÃO 1.55-IBOpro: ENTITY404 OS\n\n• Interface completa e exclusiva inspirada no padrão IBO Pro (Dark Vinhedo #09060A e Dourado Metálico #FFC83B).\n• TV ao Vivo em 3 colunas com mini-player LibVLC em tempo real e expansão instantânea para tela cheia contínua (sem áudio duplicado).\n• Motor TMDB integrado para Filmes, Séries e Novelas: sinopse completa, notas em estrelas douradas, elenco com fotos e classificação indicativa.\n• Sistema de Histórico e Progresso (Watch Marks) via Room: selos 'VISTO' e 'CONTINUAR X%' salvos automaticamente.\n• Player LibVLC avançado com Pular Abertura (Intro), Próximo Episódio automático e amplificador de volume.\n• Orientação forçada em Paisagem (Landscape) com tela cheia imersiva absoluta em todas as telas."
+  "apkUrl": "https://github.com/psamanager/psamanager.github.io/releases/download/1.56-BETA/TVSTREAMX.apk",
+  "sha256": "2C63E20CA949FB9637AE5B462F7CF15786526FDF7D230422818E02ED47B75B02",
+  "changelog": "🚀 ATUALIZAÇÃO 1.56-BETA: ENTITY404 OS\n\n• Interface completa e exclusiva inspirada no padrão IBO Pro (Dark Vinhedo #09060A e Dourado Metálico #FFC83B).\n• TV ao Vivo em 3 colunas com mini-player LibVLC em tempo real e expansão instantânea para tela cheia contínua (sem áudio duplicado).\n• Motor TMDB integrado para Filmes, Séries e Novelas: sinopse completa, notas em estrelas douradas, elenco com fotos e classificação indicativa.\n• Sistema de Histórico e Progresso (Watch Marks) via Room: selos 'VISTO' e 'CONTINUAR X%' salvos automaticamente.\n• Player LibVLC avançado com Pular Abertura (Intro), Próximo Episódio automático e amplificador de volume.\n• Orientação forçada em Paisagem (Landscape) com tela cheia imersiva absoluta em todas as telas."
 }
