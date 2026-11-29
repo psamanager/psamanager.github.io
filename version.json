@@ -1,8 +1,8 @@
 {
-  "versionCode": 57,
-  "versionName": "1.57-BETA1",
+  "versionCode": 58,
+  "versionName": "1.58-BETA2",
   "mandatory": true,
-  "apkUrl": "https://github.com/psamanager/psamanager.github.io/releases/download/1.57-BETA1/TVSTREAMX.apk",
-  "sha256": "C8581A2C04FA8B84BFC513A19099C813126057CFA4D73CA20124061CE2BC30A6",
-  "changelog": "🚀 ATUALIZAÇÃO 1.57-BETA1: ENTITY404 OS\n\n• Interface completa e exclusiva inspirada no padrão IBO Pro (Dark Vinhedo #09060A e Dourado Metálico #FFC83B).\n• TV ao Vivo em 3 colunas com mini-player LibVLC em tempo real e expansão instantânea para tela cheia contínua (sem áudio duplicado).\n• Motor TMDB integrado para Filmes, Séries e Novelas: sinopse completa, notas em estrelas douradas, elenco com fotos e classificação indicativa.\n• Sistema de Histórico e Progresso (Watch Marks) via Room: selos 'VISTO' e 'CONTINUAR X%' salvos automaticamente.\n• Player LibVLC avançado com Pular Abertura (Intro), Próximo Episódio automático e amplificador de volume.\n• Orientação forçada em Paisagem (Landscape) com tela cheia imersiva absoluta em todas as telas."
+  "apkUrl": "https://github.com/psamanager/psamanager.github.io/releases/download/1.58-BETA2/TVSTREAMX.apk",
+  "sha256": "6F35F80CE6CEBC336A6BAE0485276FA06A9BB65C655C859CCA68C767AF2E93AA",
+  "changelog": "🚀 Atualização 1.58-BETA2\n\n• Novo visual mais moderno, rápido e intuitivo.\n• TV ao Vivo com prévia instantânea e tela cheia.\n• Filmes, Séries e Novelas com sinopse, notas e elenco.\n• Histórico automático para continuar de onde parou.\n• Melhorias na navegação por controle remoto e estabilidade."
 }
