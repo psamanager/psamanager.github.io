@@ -1,8 +1,8 @@
 {
-  "versionCode": 51,
-  "versionName": "1.51-BETA3",
+  "versionCode": 55,
+  "versionName": "1.55-IBOpro",
   "mandatory": true,
-  "apkUrl": "https://github.com/psamanager/psamanager.github.io/releases/download/1.51-BETA3/TVSTREAMX.apk",
-  "sha256": "091081D18A32E06AAD957F9A020C4A53A2F500B57AEBAB5CC9C2E5F634A55390",
-  "changelog": "🚀 ATUALIZAÇÃO 1.51-BETA3: ENTITY404 OS\n\n• Nova interface exclusiva estilo Sistema Operacional para Celular e TV.\n• Sincronização inteligente de Canais, Filmes e Séries com renovação automática.\n• Pastas organizadas por seção e busca instantânea.\n• Melhorias de estabilidade na reprodução e segurança reforçada."
+  "apkUrl": "https://github.com/psamanager/psamanager.github.io/releases/download/1.55-IBOpro/TVSTREAMX.apk",
+  "sha256": "F033FF914786103A8C8D1EFD5F9BA2CF68EEA5FEC8A75FBFF8CC7A8A25358926",
+  "changelog": "🚀 ATUALIZAÇÃO 1.55-IBOpro: ENTITY404 OS\n\n• Interface completa e exclusiva inspirada no padrão IBO Pro (Dark Vinhedo #09060A e Dourado Metálico #FFC83B).\n• TV ao Vivo em 3 colunas com mini-player LibVLC em tempo real e expansão instantânea para tela cheia contínua (sem áudio duplicado).\n• Motor TMDB integrado para Filmes, Séries e Novelas: sinopse completa, notas em estrelas douradas, elenco com fotos e classificação indicativa.\n• Sistema de Histórico e Progresso (Watch Marks) via Room: selos 'VISTO' e 'CONTINUAR X%' salvos automaticamente.\n• Player LibVLC avançado com Pular Abertura (Intro), Próximo Episódio automático e amplificador de volume.\n• Orientação forçada em Paisagem (Landscape) com tela cheia imersiva absoluta em todas as telas."
 }
