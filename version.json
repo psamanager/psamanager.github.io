@@ -1,8 +1,8 @@
 {
-  "versionCode": 58,
-  "versionName": "1.58-BETA2",
+  "versionCode": 59,
+  "versionName": "1.0.59-BETA",
   "mandatory": true,
-  "apkUrl": "https://github.com/psamanager/psamanager.github.io/releases/download/1.58-BETA2/TVSTREAMX.apk",
-  "sha256": "6F35F80CE6CEBC336A6BAE0485276FA06A9BB65C655C859CCA68C767AF2E93AA",
-  "changelog": "🚀 Atualização 1.58-BETA2\n\n• Novo visual mais moderno, rápido e intuitivo.\n• TV ao Vivo com prévia instantânea e tela cheia.\n• Filmes, Séries e Novelas com sinopse, notas e elenco.\n• Histórico automático para continuar de onde parou.\n• Melhorias na navegação por controle remoto e estabilidade."
+  "apkUrl": "https://github.com/psamanager/psamanager.github.io/releases/download/1.0.59-BETA/TVSTREAMX.apk",
+"sha256": "0B37F40B6EF796121D957B75DA866292D7FCB9D60FDA00ABA2803E2A4C712A0D",
+  "changelog": "🚀 Atualização 1.0.59-BETA\n\n• Novo visual mais moderno, rápido e intuitivo.\n• TV ao Vivo com prévia instantânea e tela cheia.\n• Filmes, Séries e Novelas com sinopse, notas e elenco.\n• Histórico automático para continuar de onde parou.\n• Melhorias na navegação por controle remoto e estabilidade."
 }
